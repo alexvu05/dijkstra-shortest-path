@@ -1,7 +1,9 @@
 package com.example.dijkstra;
 
+import org.springframework.stereotype.Service;
 import java.util.*;
 
+@Service
 public class DijkstraService {
 
     static class Edge {
